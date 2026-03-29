@@ -38,7 +38,12 @@ export function Navbar() {
           gap: 8,
         }}
       >
-        <span>⚛</span>NYN<span style={{ color: "var(--white)" }}>.DEV</span>
+        <img 
+          src="/logo.svg" 
+          alt="NYN Logo" 
+          style={{ width: 32, height: 32, filter: "drop-shadow(0 0 8px var(--neon))" }}
+        />
+        NYN<span style={{ color: "var(--white)" }}>.DEV</span>
       </div>
       <div className="desktop-nav" style={{ display: "flex", gap: 36, alignItems: "center" }}>
         {LINKS.map((l) => (

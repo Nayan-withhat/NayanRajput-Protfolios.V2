@@ -1,0 +1,42 @@
+<svg width="100" height="100" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="2" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <style>
+      @keyframes pulse {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.6; }
+      }
+      .pulse { animation: pulse 2s infinite; }
+    </style>
+  </defs>
+
+  <!-- Center circle (core) -->
+  <circle cx="50" cy="50" r="8" fill="#00ff41" filter="url(#glow)" class="pulse"/>
+
+  <!-- Orbit 1 -->
+  <circle cx="50" cy="50" r="20" fill="none" stroke="#00b4d8" stroke-width="1.5" opacity="0.6"/>
+  <circle cx="70" cy="50" r="3" fill="#00b4d8" filter="url(#glow)"/>
+
+  <!-- Orbit 2 -->
+  <circle cx="50" cy="50" r="30" fill="none" stroke="#ff006e" stroke-width="1.5" opacity="0.5"/>
+  <circle cx="50" cy="20" r="3" fill="#ff006e" filter="url(#glow)"/>
+
+  <!-- Orbit 3 -->
+  <circle cx="50" cy="50" r="40" fill="none" stroke="#a855f7" stroke-width="1.5" opacity="0.4"/>
+  <circle cx="10" cy="50" r="3" fill="#a855f7" filter="url(#glow)"/>
+
+  <!-- Outer ring -->
+  <circle cx="50" cy="50" r="48" fill="none" stroke="#00f5d4" stroke-width="1" opacity="0.3"/>
+
+  <!-- Corner accents -->
+  <circle cx="10" cy="10" r="2" fill="#00ff41" filter="url(#glow)"/>
+  <circle cx="90" cy="10" r="2" fill="#00ff41" filter="url(#glow)"/>
+  <circle cx="10" cy="90" r="2" fill="#00ff41" filter="url(#glow)"/>
+  <circle cx="90" cy="90" r="2" fill="#00ff41" filter="url(#glow)"/>
+</svg>
